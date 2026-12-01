@@ -18,7 +18,7 @@ npm run dev
 
 No redesign: original Brk CSS/JS/images and original page HTML/copy.
 
-Rental pricing cards came from MySQL (`plan`) in PHP, so that block is empty here until plans are pasted as static HTML.
+Rental pricing cards came from MySQL (`plan`) in PHP, so that block is empty here until plans are pasted as static HTML. 
 
 ## Important: Console Ninja
 
